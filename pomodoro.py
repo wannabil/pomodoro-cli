@@ -18,13 +18,11 @@ class PomodoroTimer:
     WORK_DURATION = 25 * 60
     SHORT_BREAK_DURATION = 5 * 60
     LONG_BREAK_DURATION = 15 * 60
-    TEST_MODE_DURATION = 5
     
-    def __init__(self, test_mode: bool = True):
+    def __init__(self):
         """Initialize the Pomodoro timer."""
         self.session_tracker = SessionTracker()
         self.display = DisplayManager()
-        self.test_mode = test_mode
         
         # Timer state
         self.remaining_seconds = 0
@@ -48,9 +46,7 @@ class PomodoroTimer:
         return duration_map.get(session_type, 0)
     
     def _get_work_duration(self) -> int:
-        """Get work session duration (5 seconds in test mode for first session)."""
-        if self.test_mode and self.session_tracker.completed_work_sessions == 0:
-            return self.TEST_MODE_DURATION
+        """Get work session duration."""
         return self.WORK_DURATION
         
     def start_session(self, session_type: SessionType) -> None:
@@ -309,7 +305,7 @@ class PomodoroTimer:
 
 def main():
     """Main entry point."""
-    timer = PomodoroTimer(test_mode=True)
+    timer = PomodoroTimer()
     timer.run()
 
 

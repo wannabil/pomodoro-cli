@@ -116,13 +116,6 @@ While the timer is running, type commands in the terminal:
 - **`quit`** or **`q`** - Quit the timer
 - **[Ctrl+C]** - Emergency quit
 
-## Test Mode
-
-By default, the first work session runs for **5 seconds** for testing purposes. When a session completes:
-- A system notification will appear on your screen (works on macOS, Linux, and Windows)
-- The timer will wait for you to type `continue` or `c` before starting the next session
-- This allows you to take a break and manually start the next session when ready
-
 ## Platform Support
 
 The Pomodoro timer works on:
