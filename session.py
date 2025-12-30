@@ -83,3 +83,6 @@ class SessionTracker:
             return self.completed_work_sessions + 1
         return self.completed_work_sessions
 
+
+
+

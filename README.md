@@ -26,7 +26,21 @@ A beautiful, visual terminal-based Pomodoro timer built with Python. Features AS
    ```
    If Python is not installed, download it from [python.org](https://www.python.org/downloads/)
 
-2. Install dependencies:
+2. Create and activate a virtual environment (recommended):
+   
+   **macOS/Linux:**
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate
+   ```
+   
+   **Windows:**
+   ```cmd
+   python -m venv venv
+   venv\Scripts\activate
+   ```
+
+3. Install dependencies:
    
    **On macOS, use `pip3`:**
    ```bash
@@ -61,9 +75,8 @@ A beautiful, visual terminal-based Pomodoro timer built with Python. Features AS
    python -m pip install -r requirements.txt
    ```
    
-   Option 3: Using virtual environment (recommended)
+   Option 3: Using virtual environment (if you created one in step 2)
    ```cmd
-   python -m venv venv
    venv\Scripts\activate
    pip install -r requirements.txt
    ```
